@@ -6,7 +6,7 @@
 #include <string>
 #include <fstream>
 
-class Day1_1 {
+class solution_2025_1_1 {
 public:
 	static std::string run(const std::string &inputFile_dir);
 };

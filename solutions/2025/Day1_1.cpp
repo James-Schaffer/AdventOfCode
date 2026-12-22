@@ -3,7 +3,7 @@
 
 #include "Day1_1.h"
 
-std::string Day1_1::run(const std::string &inputFile_dir) {
+std::string solution_2025_1_1::run(const std::string &inputFile_dir) {
 	std::ifstream inputFile(inputFile_dir);
 
 	int p = 50;
