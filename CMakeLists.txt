@@ -45,4 +45,8 @@ add_executable(AdventOfCode main.cpp
         solutions/2026/solution_2026_1_1.cpp
         solutions/2026/solution_2026_1_2.h
         solutions/2026/solution_2026_1_2.cpp
+        solutions/2026/solution_2026_2_1.cpp
+        solutions/2026/solution_2026_2_1.h
+        solutions/2026/solution_2026_2_2.cpp
+        solutions/2026/solution_2026_2_2.h
 )
