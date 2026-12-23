@@ -1,3 +1,9 @@
+# 2026
+
+
+
+# 2025
+
 ## My solutions to advent of code 2025
 
 I have wanted to do advent of code for a few years now, often intimidated by the complexity, length and lack of faith in myself I put it off, this year I'm putting the excuses aside and giving it a go. I'm using C++ which is a language I'm currently learning (as per starting, I feel alot more confident now - James over a month later). I thought this would be a fun way of practicing C++ and finally doing an advent of code. Also, I'm doing this AI free*.
