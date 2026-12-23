@@ -1,13 +1,13 @@
-// FILE INFOMATION HERE
 // Created by James Schaffer on 22/12/2026.
 
-#include "2026_1_1.h"
+#include "solution_2026_1_2.h"
 
 #include <algorithm>
 #include <map>
 #include <fstream>
+#include <limits>
 
-std::string solution_2026_1_1::run(const std::string &inputFile_dir) {
+std::string solution_2026_1_2::run(const std::string &inputFile_dir) {
 	std::ifstream inputFile(inputFile_dir);
 
 	std::map<int, int> counts = {};
@@ -23,23 +23,27 @@ std::string solution_2026_1_1::run(const std::string &inputFile_dir) {
 		}
 	}
 
-	int highest[3] = {-1, -1, -1};
-	int smallest = 0;
+	int lowest[3] = {-1, -1, -1};
+	int biggest = 0;
 
 	for (std::map<int, int>::iterator it = counts.begin(); it != counts.end(); it++) {
-		if (it->second > counts[highest[smallest]]) {
-			highest[smallest] = it->first;
+		if (lowest[biggest]==-1 || it->second < counts[lowest[biggest]]) {
+			lowest[biggest] = it->first;
 
 			// New smallest
 			for (int i=0; i<3; i++) {
-				if (counts[highest[i]] < counts[highest[smallest]]) {
-					smallest = i;
+				if (lowest[i]==-1) {
+					biggest = i;
+					break;
+				}
+				if (counts[lowest[i]] > counts[lowest[biggest]]) {
+					biggest = i;
 				}
 			}
 		}
 	}
 
-	int solution = highest[0] * highest[1] * highest[2];
+	int solution = lowest[0] * lowest[1] * lowest[2];
 
 	inputFile.close();
 	return std::to_string(solution);

@@ -4,7 +4,7 @@ project(AdventOfCode)
 set(CMAKE_CXX_STANDARD 20)
 
 add_executable(AdventOfCode main.cpp
-        solutions/func_sig.h
+        solutions/type_signatures.h
 
         solutions/2025/2025_includes.h
         solutions/2025/Day1_1.cpp
@@ -41,6 +41,8 @@ add_executable(AdventOfCode main.cpp
         solutions/2025/Day8_2.h
 
         solutions/2026/2026_includes.h
-        solutions/2026/2026_1_1.cpp
-        solutions/2026/2026_1_1.h
+        solutions/2026/solution_2026_1_1.h
+        solutions/2026/solution_2026_1_1.cpp
+        solutions/2026/solution_2026_1_2.h
+        solutions/2026/solution_2026_1_2.cpp
 )
